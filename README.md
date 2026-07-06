@@ -26,5 +26,5 @@ gcc filename.c -o program
 ./program
 ```
 
-
+Author
 **Anamta Shaikh**
